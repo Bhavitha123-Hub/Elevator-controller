@@ -1,0 +1,53 @@
+# Elevator Controller using Verilog HDL
+
+## Overview
+
+This project implements a simple 4-floor Elevator Controller using Verilog HDL. The elevator moves between floors based on user requests and controls its direction automatically.
+
+## Features
+
+- Supports 4 floors (0–3)
+- Up and Down movement
+- Floor request handling
+- Reset functionality
+- Simple finite state machine (FSM)
+
+## Inputs
+
+| Signal | Width | Description |
+|---------|-------|-------------|
+| clk | 1 | Clock |
+| reset | 1 | Reset |
+| request | 2 | Requested floor |
+
+## Outputs
+
+| Signal | Width | Description |
+|---------|-------|-------------|
+| current_floor | 2 | Current floor |
+| direction | 1 | 0 = Down, 1 = Up |
+
+## Simulation
+
+Simulation verifies:
+
+- Reset operation
+- Move from Floor 0 to Floor 3
+- Move from Floor 3 to Floor 1
+- Multiple floor requests
+
+## Tools Used
+
+- Verilog HDL
+- ModelSim / Vivado Simulator
+- GitHub
+
+## Project Structure
+
+```
+Elevator-Controller/
+│── README.md
+│── elevator_controller.v
+│── elevator_controller_tb.v
+│── simulation_output.png
+```

@@ -1,0 +1,13 @@
+Time=0    Request=0  Current Floor=0 Direction=0
+
+Time=15   Request=3  Current Floor=1 Direction=1
+
+Time=25   Request=3  Current Floor=2 Direction=1
+
+Time=35   Request=3  Current Floor=3 Direction=1
+
+Time=55   Request=1  Current Floor=2 Direction=0
+
+Time=65   Request=1  Current Floor=1 Direction=0
+
+Time=95   Request=2  Current Floor=2 Direction=1
